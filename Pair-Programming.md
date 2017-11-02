@@ -22,3 +22,6 @@
 * Hands off the keyboard. 
 * Reasons through the code aloud, giving instructions to their partner and answering their questions. 
 * Instructions are descriptive but in English. Doesn't tell their partner every character or tag. 
+
+## Links
+* [Agile Alliance](https://www.agilealliance.org/glossary/pairing/#q=~(filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'pair*20programming))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
