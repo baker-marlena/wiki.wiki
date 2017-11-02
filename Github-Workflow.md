@@ -8,18 +8,18 @@
 * Contributors must fork and clone repo to work on it, no write access to the main repo. 
 * Changes are submitted and merged via pull requests. 
 * No one writes directly to master. 
-[Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
+* [Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
 ## Feature Branch
 * A new branch is made from master for each feature. 
 * The feature branch is usually tested, reviewed, or both before being merged into master.
-[Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+* [Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 ## Gitflow
 * Two 'master' branches. Master and development. 
 * Development tracks features via feature branching. 
 * Master tracks release versions via merging in development. 
-[Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* [Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 ## Pull Requests
 * In addition to being necessary for forking workflow, pull requests can be used as a check in before merging feature branches. 
