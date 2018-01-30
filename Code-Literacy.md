@@ -24,7 +24,6 @@
 #### Exercise
 
 1. Select one of these files:
-    -  
 1. Describe what a function from the file does in plain english. 
 
 ## Debugging Unfamiliar Code
