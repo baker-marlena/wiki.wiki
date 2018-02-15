@@ -21,14 +21,14 @@
 * This is why it's ideal to work out the bugs in your app before you deploy. Testing changes locally is fast! 
 
 #### Use logs to see what the obscured parts of your app are doing.
-* Even down to making sure that your function is being called our your route is being hit, logs can tell you a lot about your code. All it takes is one undefined variable to break a whole feature, and you may have never known. 
+* Even down to making sure that your function is being called or your route is being hit, logs can tell you a lot about your code. All it takes is one undefined variable to break a whole feature, and you may have never known. 
 
 #### Rule out parts of your app. 
 * When you have a server and a database and a client side app with three libraries it can be difficult to tell where the bug lives. Follow the flow of data to see which piece isn't getting what it needs. 
 
 ##### EX: form --> app --> server --> database
 ```
-Check that you're capturing your form data first. If that checks out, make sure your fetch request is sending the right stuff. Then follow the trail to the server and make sure that your `req.body` checks out. If that's all good, then it's time to dig into your queries. 
+Check that you're capturing your form data first. If that checks out, make sure your fetch request is sending the right stuff. Then follow the trail to the server and make sure that your req.body checks out. If that's all good, then it's time to dig into your queries. 
 ```
 #### Comment out code to isolate the problem. 
 * As your code gets more complex there's more parts that can fail. Comment out code that may be affecting the problem functionality bit by bit to pin point the problem line. 
