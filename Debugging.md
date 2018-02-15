@@ -25,6 +25,7 @@
 
 #### Rule out parts of your app. 
 * When you have a server and a database and a client side app with three libraries it can be difficult to tell where the bug lives. Follow the flow of data to see which piece isn't getting what it needs. 
+* Use strings to label your logs! Once you have a few it becomes difficult to tell what is what. 
 
 ##### EX: form --> app --> server --> database
 ```
