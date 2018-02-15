@@ -1,34 +1,54 @@
-# Debugging Practice
-### Habit building
-For the next 10 bugs you encounter: 
+## Debugging workflow
 
-1. When you encounter an error, answer these questions. 
-	1.  What makes you say your code isn't working?
-	2. What did you expect your code to do and why?
-	3. What did your code do instead and how do you know?
+#### Evaluate your code and what is wrong with it.
+* When you encounter an error, answer these questions. 
+	1. What makes you say your code isn't working?
+	2. What did you expect your code to do?
+	3. What did your code do instead and how do you know
 
-### Isolate your bug
-1. Clear all the console errors you can. You can’t assume that an error is unrelated. 
+#### Read error messages.
+* Stop and read what the error says. Error messages exist to give us information about what's wrong with our code. If you don't understand the error you're getting, google it and see if anyone else has come across it. (Hint: They have.)  
+* Some places to look for error messages. 
+  * Website in the browser: Developer Tools > Console 
+  * Server running locally: Terminal tab where the server is running
+  * Server on Heroku: from the directory you push to Heroku run `$ heroku logs --tail`
 
-### Use debugger
+#### Clean up your console.
+* Clear all the errors you can. You can’t assume that an error is unrelated. Remove them from the equation. 
 
-### Reading error messages
+#### Run your code often. (And develop locally)
+* You won't know if a fix worked unless you try it. It costs nothing to save your file and refresh, or let nodemon/lite-server do it for you. 
+* This is why it's ideal to work out the bugs in your app before you deploy. Testing changes locally is fast! 
 
-### Unexpected bracket is a red flag
+#### Use logs to see what the obscured parts of your app are doing.
+* Even down to making sure that your function is being called our your route is being hit, logs can tell you a lot about your code. All it takes is one undefined variable to break a whole feature, and you may have never known. 
 
-### Docs and error references
+#### Rule out parts of your app. 
+* When you have a server and a database and a client side app with three libraries it can be difficult to tell where the bug lives. Follow the flow of data to see which piece isn't getting what it needs. 
 
-### Errors are not the end of the world. Learn from them.
+##### EX: form --> app --> server --> database
+```
+Check that you're capturing your form data first. If that checks out, make sure your fetch request is sending the right stuff. Then follow the trail to the server and make sure that your `req.body` checks out. If that's all good, then it's time to dig into your queries. 
+```
+#### Comment out code to isolate the problem. 
+* As your code gets more complex there's more parts that can fail. Comment out code that may be affecting the problem functionality bit by bit to pin point the problem line. 
 
-### Run your code often / comment out code to isolate. 
+## Errors are not the end of the world. Learn from them.
+Debugging is not just a fact of life as a developer, it's a great way to understand code better. You can learn a lot about how your code works when you have to look past what you assumed was right and fix it. 
+
+## Tips and Tricks
+#### Unexpected bracket errors are a red flag.
+#### Check docs and see if they have an error reference.
+#### Use debugger.
 
 ## Debugging Unfamiliar Code
 
 **Goal:** Be able to run and [verb] bugs in code you did not write and do not have much context for. 
 
-#### Exercises
+#### Exercise
 
 1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
-2. Following the instructions in the Readme, fix the bugs in the repo. 
+2. Following the instructions in the Readme, fix the bugs in the repo.
 
 https://github.com/gSchool/finding-technical-information
+
