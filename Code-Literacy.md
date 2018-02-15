@@ -25,12 +25,3 @@
 
 1. Select one of these files:
 1. Describe what a function from the file does in plain english. 
-
-## Debugging Unfamiliar Code
-
-**Goal:** Be able to 
-
-#### Exercise
-
-1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
-1. Following the instructions in the Readme, fix the bugs in the repo. 
