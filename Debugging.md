@@ -46,6 +46,8 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 #### Check the docs and see if they have an error reference.
 * Common missteps will often be documented so that they are easy to fix. 
 
+#### HTTP Codes.
+
 #### Use debugger.
 
 ## Debugging Unfamiliar Code
@@ -60,5 +62,7 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 	1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
 	1. Following the instructions in the Readme, fix the bugs in the repo.
 
+## Resources
 
+* http://blog.codeunion.io/2014/09/03/teaching-novices-how-to-debug-code/
 
