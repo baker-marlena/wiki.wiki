@@ -28,13 +28,13 @@
 
 ##### EX: form --> app --> server --> database
 ```
-Check that you're capturing your form data first. 
+Make sure that you're capturing your form data first. 
 If that checks out, make sure your fetch request is sending the right stuff. 
-Then follow the trail to the server and make sure that your req.body checks out. 
+Then follow the trail to the server and make sure that your req.body is correct. 
 If that's all good, then it's time to dig into your queries. 
 ```
 #### Comment out code to isolate the problem. 
-* As your code gets more complex there's more parts that can fail. Comment out code that may be affecting the problem functionality bit by bit to pin point the problem line. 
+* As your code gets more complex there's more parts that can fail. Comment out code that may be affecting the problem feature bit by bit to pin point the problem line. 
 
 ## Errors are not the end of the world. Learn from them.
 Debugging is not just a fact of life as a developer, it's a great way to understand code better. You can learn a lot about how your code works when you have to look past what you assumed was right and fix it. 
