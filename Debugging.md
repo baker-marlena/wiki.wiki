@@ -41,17 +41,24 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 
 ## Tips and Tricks
 #### Unexpected bracket errors are a red flag.
-#### Check docs and see if they have an error reference.
+* Syntax errors sometimes throw the wrong line number. Be sure to inspect the code around the error. 
+
+#### Check the docs and see if they have an error reference.
+* Common missteps will often be documented so that they are easy to fix. 
+
 #### Use debugger.
 
 ## Debugging Unfamiliar Code
 
-**Goal:** Be able to run and [verb] bugs in code you did not write and do not have much context for. 
+**Goal:** Be able to run and fix bugs in code you did not write and do not have much context for. 
 
-#### Exercise
+#### Exercises
 
-1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
-2. Following the instructions in the Readme, fix the bugs in the repo.
+1. ??? 
+  1. https://github.com/gSchool/finding-technical-information
+1. Non-Javascript example
+  1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
+  1. Following the instructions in the Readme, fix the bugs in the repo.
 
-https://github.com/gSchool/finding-technical-information
+
 
