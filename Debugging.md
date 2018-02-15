@@ -66,4 +66,4 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 ## Resources
 
 * http://blog.codeunion.io/2014/09/03/teaching-novices-how-to-debug-code/
-
+* https://www.codementor.io/mattgoldspink/how-to-debug-code-efficiently-and-effectively-du107u9jh
