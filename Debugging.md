@@ -54,11 +54,11 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 
 #### Exercises
 
-1. ??? 
-  1. https://github.com/gSchool/finding-technical-information
+1. Javascript Examples (Ignore the screen recording)
+	1. https://github.com/gSchool/finding-technical-information
 1. Non-Javascript example
-  1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
-  1. Following the instructions in the Readme, fix the bugs in the repo.
+	1. Fork and clone this repo: https://github.com/gSchool/coursework-unfamiliar-environment
+	1. Following the instructions in the Readme, fix the bugs in the repo.
 
 
 
