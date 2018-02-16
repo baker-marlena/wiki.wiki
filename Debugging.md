@@ -4,7 +4,7 @@
 * When you encounter an error, answer these questions. 
 	1. What makes you say your code isn't working?
 	2. What did you expect your code to do?
-	3. What did your code do instead and how do you know
+	3. What did your code do instead and how do you know?
 
 #### Read error messages.
 * Stop and read what the error says. Error messages exist to give us information about what's wrong with our code. If you don't understand the error you're getting, google it and see if anyone else has come across it. (Hint: They have.)  
@@ -48,6 +48,10 @@ Debugging is not just a fact of life as a developer, it's a great way to underst
 * Common missteps will often be documented so that they are easy to fix. 
 
 #### HTTP Codes.
+* HTTP codes are a great way to let yourself know what's happening in your server. 
+  * In your browser: Developer Tools > Network
+  * In Postman: Response headers tab or the upper right corner of the response box.
+  * Check what they mean here: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
 
 #### Use debugger.
 
