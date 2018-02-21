@@ -23,5 +23,5 @@
 
 #### Exercise
 
-1. Select one of these files:
-1. Describe what a function from the file does in plain english. 
+1. Look through this repo: https://github.com/axios/axios. 
+1. Find the 'Post' function. Describe what it's doing in plain english. 
